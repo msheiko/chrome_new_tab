@@ -90,6 +90,12 @@
     "group": "Work"
   },
   {
+    "url": "https://firmova.bitrix24.by/company/personal/user/92/tasks/",
+    "image": "/img/bitrix24.png",
+    "title": "Bitrix24",
+    "group": "Work"
+  },
+  {
     "url": "https://www.youtube.com/",
     "image": "/img/youtube.svg",
     "title": "Youtube",
@@ -100,12 +106,6 @@
     "image": "/img/yaplakal.png",
     "title": "Yaplakal",
     "group": "Relax"
-  },
-  {
-    "url": "https://translate.google.ru/",
-    "image": "/img/google-translate.svg",
-    "title": "Google Translate",
-    "group": "Мусор"
   },
   {
     "url": "https://www.wildberries.ru",
@@ -136,12 +136,6 @@
     "image": "/img/kufar.png",
     "title": "Kufar",
     "group": "Shop"
-  },
-  {
-    "url": "https://api.bellavka.by/",
-    "image": "/img/api.png",
-    "title": "API",
-    "group": "Мусор"
   },
   {
     "url": "https://ozon.by",
